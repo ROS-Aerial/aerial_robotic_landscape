@@ -81,6 +81,7 @@ Given the above [Aerial Autonomy Stacks](https://github.com/ROS-Aerial/aerial_ro
 | [kr_autonomous_flight](https://github.com/KumarRobotics/kr_autonomous_flight)   | ✓    | Stereo camera/LiDAR/IMU | ROS 1 | Gazebo | Pixhawk | 04/2026 |
 | [px4_sim_ros2](https://github.com/ParsaKhaledi/px4_sim_ros2)   | ✓    | Stereo camera | ROS 2 | Gazebo | PX4 | 06/2026 |
 | [pidrone_pkg](https://github.com/h2r/pidrone_pkg/tree/dd21)   | ✓    | Mono camera/IR | ROS 1 | N/A | Duckiedrone | 05/2024 |
+| [px4-ros2-drone-nav](https://github.com/formiat/px4-ros2-drone-nav)   | ✓    | Stereo camera/ToF/IMU or LiDAR/IMU | ROS 2 | Gazebo | PX4 | 12/2026 |
 
 
 _Table last updated on **December 14th, 2026 at 03:26:37 PM UTC**_
