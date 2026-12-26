@@ -19,6 +19,7 @@ Comparison of Flight Control Firmware. [[1]](#references)
 | [Paparazzi](https://github.com/paparazzi/paparazzi/)   | [v6.4.0](https://github.com/paparazzi/paparazzi/releases)             | ChibiOS / Scheduler      | C/Python        | GPL-3.0  / GFDL / GPL-3.0              |                    |
 | [ROSflight](https://github.com/rosflight/rosflight_firmware/)   | [v1.3.0](https://github.com/rosflight/rosflight_firmware/releases)                    | Linux             | C               | BSD 3-Clause                  |
 | [Crazyflie Firmware](https://github.com/bitcraze/crazyflie-firmware/)   | [v2025.09](https://github.com/bitcraze/crazyflie-firmware/releases)          | Linux             | C               | GPL-3.0                       |    
+| [Tobas](https://github.com/TobasFlightControl/tobas)   | [v2.16.11 (ROS 2 Jazzy)](https://github.com/TobasFlightControl/tobas/tree/2.16.11)  | Linux                    | C++             | GPL-3.0-or-later                       |
 
 
 Here is a list of autopilot suites that are either EOL (End of Life) or haven't received an update in the last 5 years:
@@ -45,6 +46,7 @@ Comparison of GCS software and their supported platforms.[[2]](#references)
 | LibrePilot GCS           | [v16.09](https://github.com/librepilot/LibrePilot/tags)                          | LibrePilot                   | ✓/✓/✓       | UAVTalk            | C++ / Qt               | GPL-3.0-only              |
 | Betaflight-Configurator  | [v10.10.0](https://github.com/betaflight/betaflight-configurator/releases)       | Betaflight                   | ✓/✓/✓       | MSP, MAVLink       | Electron / JavaScript  | GPL-3.0-only              |
 | iNAV-Configurator        | [v8.0.1](https://github.com/iNavFlight/inav-configurator/releases)               | iNAV                         | ✓/✓/✓       | MSP, MAVLink       | Electron / JavaScript  | GPL-3.0-only              |
+| Tobas GCS                | [v2.16.11 (ROS 2 Jazzy)](https://github.com/TobasFlightControl/tobas/tree/2.16.11)             | Tobas                        | ✓/✕/✕       | ROS 2 (DDS)        | Qt / C++               | GPL-3.0-or-later          |
 
 > **Notes:**  
 > - Order for OS is Linux/Windows/macOS, with ✓ = supported, ◐ = partial, ✕ = not supported.
