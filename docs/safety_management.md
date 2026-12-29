@@ -73,6 +73,10 @@ These behaviors can include the following:
 * Paparazzi UAV: <https://wiki.paparazziuav.org/wiki/Failsafe>
 * Crazyflie firmware: <https://www.bitcraze.io/documentation/repository/crazyflie-firmware/master/functional-areas/supervisor/>
 
+**Fail-safe behavior compared in simulation**
+
+* ArduPilot and PX4 through the same faults (lost link, lost satellite fix, wind, battery loss), each alone and in every pair: <https://digitaltwinsecurity.ai/research/ardupilot-and-px4-same-faults/>
+
 
 ### Emergencies
 
